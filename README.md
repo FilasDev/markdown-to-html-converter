@@ -1,6 +1,6 @@
 # Markdown to HTML Converter
 
-> Built as part of the freeCodeCamp Responsive Web Design Certification.
+> Built as part of the freeCodeCamp Javascript Certification.
 
 ![Project Preview](./preview.png)
 
